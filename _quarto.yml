@@ -44,18 +44,18 @@ website:
             href: materials/blog.qmd
           - text: week 7 (11/09) - **AI for EDS 2**
             href: materials/GenAI2.qmd
-      # - text: winter
-      #   menu:
-      #     - text: week 1 (01/07) - **job search kickoff**
-      #       href: materials/job-search.qmd
-      #     - text: week 2 (01/14) - **professional development skills**
-      #       href: materials/professional-dev.qmd
-      #     - text: week 4 (01/28) - **career panel**
-      #       href: materials/winter-panel.qmd
-      #     - text: week 5 (02/04) - **resume & cover letter**
-      #       href: materials/resume-cover-letter.qmd
-      #     - text: week 6 (02/11) - **LinkedIn**
-      #       href: materials/linkedin.qmd
+      - text: winter
+        menu:
+          - text: week 1 (01/07) - **job search kickoff**
+            href: materials/job-search.qmd
+          - text: week 2 (01/14) - **professional development skills**
+            href: materials/professional-dev.qmd
+          - text: week 4 (01/28) - **career panel**
+            href: materials/winter-panel.qmd
+          - text: week 5 (02/04) - **resume & cover letter**
+            href: materials/resume-cover-letter.qmd
+          - text: week 6 (02/11) - **LinkedIn**
+            href: materials/linkedin.qmd
       - text: BrenConnect
         href: http://brenconnect.bren.ucsb.edu
         target: _blank
