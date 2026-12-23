@@ -114,7 +114,7 @@ knitr::include_graphics("images/sam.png")
 #| echo: false
 #| fig-align: "center"
 #| out-width: "55%"
-knitr::include_graphics("images/")
+knitr::include_graphics("images/kat.png")
 ```
 ::: {.center-text}
 
