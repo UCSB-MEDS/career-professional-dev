@@ -38,64 +38,91 @@ Success in environmental data science—and in your career more broadly—requir
 
 ::: {.grid}
 
-::: {.g-col-12 .g-col-md-3}
+::: {.g-col-12 .g-col-md-4}
 ```{r}
-#| eval: true 
+#| eval: true
 #| echo: false
 #| fig-align: "center"
-#| out-width: "55%" 
+#| out-width: "55%"
 knitr::include_graphics("images/amanda.png")
 ```
 ::: {.center-text}
-[**Amanda Asquith-Caya**]{.teal-text}  
-**Email:** [aasquith@ucsb.edu](mailto::aasquith@ucsb.edu)  
+[**Amanda Asquith-Caya**]{.teal-text}
+
+**Email:** [aasquith@ucsb.edu](mailto::aasquith@ucsb.edu)
+
 **Learn more:** [Bren profile](https://bren.ucsb.edu/people/amanda-asquith-caya){target="_blank"}
 :::
 :::
 
-
-::: {.g-col-12 .g-col-md-3}
+::: {.g-col-12 .g-col-md-4}
 ```{r}
-#| eval: true 
+#| eval: true
 #| echo: false
 #| fig-align: "center"
-#| out-width: "55%" 
+#| out-width: "55%"
 knitr::include_graphics("images/monica.png")
 ```
 ::: {.center-text}
-[**Monica Illes**]{.teal-text}  
-**Email:** [monica@bren.ucsb.edu](mailto::monica@bren.ucsb.edu)  
+[**Monica Illes**]{.teal-text}
+
+**Email:** [monica@bren.ucsb.edu](mailto::monica@bren.ucsb.edu)
+
 **Learn more:** [Bren profile](https://bren.ucsb.edu/people/monica-illes){target="_blank"}
 :::
 :::
 
-::: {.g-col-12 .g-col-md-3}
+::: {.g-col-12 .g-col-md-4}
 ```{r}
-#| eval: true 
+#| eval: true
 #| echo: false
 #| fig-align: "center"
-#| out-width: "55%" 
+#| out-width: "55%"
 knitr::include_graphics("images/annie.png")
 ```
 ::: {.center-text}
-[**Annie Adams**]{.teal-text}  
-**Email:** [aradams@ucsb.edu](mailto::aradams@ucsb.edu)  
+[**Annie Adams**]{.teal-text}
+
+**Email:** [aradams@ucsb.edu](mailto::aradams@ucsb.edu)
+
 **Learn more:** [Bren profile](https://bren.ucsb.edu/people/annie-adams){target="_blank"}
 :::
 :::
 
-::: {.g-col-12 .g-col-md-3}
+::: {.g-col-12 .g-col-md-4 .g-start-md-3}
 ```{r}
-#| eval: true 
+#| eval: true
 #| echo: false
 #| fig-align: "center"
-#| out-width: "55%" 
+#| out-width: "55%"
 knitr::include_graphics("images/sam.png")
 ```
 ::: {.center-text}
-[**Sam Shanny-Csik**]{.teal-text}  
-**Email:** [scsik@ucsb.edu](mailto::scsik@ucsb.edu)  
+
+[**Sam Shanny-Csik**]{.teal-text}
+
+**Email:** [scsik@ucsb.edu](mailto::scsik@ucsb.edu)
+
+
 **Learn more:** [Personal website](https://samanthacsik.github.io/){target="_blank"}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+```{r}
+#| eval: true
+#| echo: false
+#| fig-align: "center"
+#| out-width: "55%"
+knitr::include_graphics("images/")
+```
+::: {.center-text}
+
+[**Kat Le**]{.teal-text}
+
+**Email:** [kat@bren.ucsb.edu](mailto::kat@bren.ucsb.edu)
+
+**Learn more:** [Bren profile](https://bren.ucsb.edu/people/kat-le){target="_blank"}
 :::
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Resume Updates & Cover Letter Workshop"
-subtitle: "Winter | Week 6"
-description: "Wednesday, February 4^th^, 2026"
+subtitle: "Winter | Week 3"
+description: "Wednesday, January 20^th^, 2027"
 ---
 
 ::: {.center-text}
@@ -33,18 +33,13 @@ By the end of today's workshop, you should be able to:
 
 ### Review resume feedback
 
-Review resume feedback from your Fall Career Appointment and bring your resume to this session to continue refining it. 
+Review any resume feedback from  Fall or via Quinncia and bring your resume to this session to continue refining it. 
 
 ### Read this [BrenConnect Article](https://brenconnect.bren.ucsb.edu/s/article/The-Bren-Antique-Store-Editing-Approach){target="_blank"}
 
 If you haven’t already, read the [Bren Antique Store Editing Approach](https://brenconnect.bren.ucsb.edu/s/article/The-Bren-Antique-Store-Editing-Approach){target="_blank"} article on how to catch 99% of resume or CV errors. 
 
-## {{< fa person-chalkboard title="a person pointing at a chalkboard" >}} Workshop Materials {#workshop-materials}
 
-| Content Type | Materials              | Notes |
-|--------------|------------------------|-------|
-| Slides | [Write + Target Your Cover Letters to Stand Out: The Step-by-Step Bren Approach](https://ucsb.app.box.com/s/ub3bqrf683jcqtjwni0dfiomtkmpp7kj){target="_blank"} | *NA* |
-: {.hover .bordered tbl-colwidths="[20,50,30]"} 
 
 ## {{< fa plus title="plus" >}} What should I continue working on? {#continue-working}
 
